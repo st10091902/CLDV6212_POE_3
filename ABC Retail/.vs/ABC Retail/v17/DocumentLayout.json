@@ -1,0 +1,293 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|c:\\users\\marco\\onedrive\\desktop\\school\\degree\\year 2\\cldv6212\\website\\abc retail\\abc retail\\abc retail\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|solutionrelative:abc retail\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|c:\\users\\marco\\onedrive\\desktop\\school\\degree\\year 2\\cldv6212\\website\\abc retail\\abc retail\\abc retail\\filters\\adminonlyattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|solutionrelative:abc retail\\filters\\adminonlyattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|c:\\users\\marco\\onedrive\\desktop\\school\\degree\\year 2\\cldv6212\\website\\abc retail\\abc retail\\abc retail\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|solutionrelative:abc retail\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|c:\\users\\marco\\onedrive\\desktop\\school\\degree\\year 2\\cldv6212\\website\\abc retail\\abc retail\\abc retail\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|solutionrelative:abc retail\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|c:\\users\\marco\\onedrive\\desktop\\school\\degree\\year 2\\cldv6212\\website\\abc retail\\abc retail\\abc retail\\filters\\requireloginfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|solutionrelative:abc retail\\filters\\requireloginfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|c:\\users\\marco\\onedrive\\desktop\\school\\degree\\year 2\\cldv6212\\website\\abc retail\\abc retail\\abc retail\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|solutionrelative:abc retail\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|c:\\users\\marco\\onedrive\\desktop\\school\\degree\\year 2\\cldv6212\\website\\abc retail\\abc retail\\abc retail\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|solutionrelative:abc retail\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|c:\\users\\marco\\onedrive\\desktop\\school\\degree\\year 2\\cldv6212\\website\\abc retail\\abc retail\\abc retail\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|solutionrelative:abc retail\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|c:\\users\\marco\\onedrive\\desktop\\school\\degree\\year 2\\cldv6212\\website\\abc retail\\abc retail\\abc retail\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|solutionrelative:abc retail\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|c:\\users\\marco\\onedrive\\desktop\\school\\degree\\year 2\\cldv6212\\website\\abc retail\\abc retail\\abc retail\\services\\sqluserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|solutionrelative:abc retail\\services\\sqluserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|c:\\users\\marco\\onedrive\\desktop\\school\\degree\\year 2\\cldv6212\\website\\abc retail\\abc retail\\abc retail\\services\\ordersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|solutionrelative:abc retail\\services\\ordersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|c:\\users\\marco\\onedrive\\desktop\\school\\degree\\year 2\\cldv6212\\website\\abc retail\\abc retail\\abc retail\\views\\home\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|solutionrelative:abc retail\\views\\home\\admindashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|c:\\users\\marco\\onedrive\\desktop\\school\\degree\\year 2\\cldv6212\\website\\abc retail\\abc retail\\abc retail\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|solutionrelative:abc retail\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|c:\\users\\marco\\onedrive\\desktop\\school\\degree\\year 2\\cldv6212\\website\\abc retail\\abc retail\\abc retail\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|solutionrelative:abc retail\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|c:\\users\\marco\\onedrive\\desktop\\school\\degree\\year 2\\cldv6212\\website\\abc retail\\abc retail\\abc retail\\services\\tableclients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|solutionrelative:abc retail\\services\\tableclients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|c:\\users\\marco\\onedrive\\desktop\\school\\degree\\year 2\\cldv6212\\website\\abc retail\\abc retail\\abc retail\\views\\queue\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|solutionrelative:abc retail\\views\\queue\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|c:\\users\\marco\\onedrive\\desktop\\school\\degree\\year 2\\cldv6212\\website\\abc retail\\abc retail\\abc retail\\controllers\\queuecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{910FE2F8-3C13-4A55-BF28-03868E9DADD7}|ABC Retail\\ABC Retail.csproj|solutionrelative:abc retail\\controllers\\queuecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ABC Retail\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ABC Retail\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T21:33:55.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminOnlyAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Filters\\AdminOnlyAttribute.cs",
+              "RelativeDocumentMoniker": "ABC Retail\\Filters\\AdminOnlyAttribute.cs",
+              "ToolTip": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Filters\\AdminOnlyAttribute.cs",
+              "RelativeToolTip": "ABC Retail\\Filters\\AdminOnlyAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T21:33:24.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RequireLoginFilter.cs",
+              "DocumentMoniker": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Filters\\RequireLoginFilter.cs",
+              "RelativeDocumentMoniker": "ABC Retail\\Filters\\RequireLoginFilter.cs",
+              "ToolTip": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Filters\\RequireLoginFilter.cs",
+              "RelativeToolTip": "ABC Retail\\Filters\\RequireLoginFilter.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAuwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T21:25:27.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "ABC Retail\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "ABC Retail\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAcwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T21:18:50.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Views\\Orders\\Index.cshtml",
+              "RelativeDocumentMoniker": "ABC Retail\\Views\\Orders\\Index.cshtml",
+              "ToolTip": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Views\\Orders\\Index.cshtml",
+              "RelativeToolTip": "ABC Retail\\Views\\Orders\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T21:14:25.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "ABC Retail\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Controllers\\CartController.cs",
+              "RelativeToolTip": "ABC Retail\\Controllers\\CartController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA9wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T21:13:34.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "ABC Retail\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Models\\CartItem.cs",
+              "RelativeToolTip": "ABC Retail\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T21:13:23.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrdersService.cs",
+              "DocumentMoniker": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Services\\OrdersService.cs",
+              "RelativeDocumentMoniker": "ABC Retail\\Services\\OrdersService.cs",
+              "ToolTip": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Services\\OrdersService.cs",
+              "RelativeToolTip": "ABC Retail\\Services\\OrdersService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T20:49:00.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ABC Retail\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ABC Retail\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAwwG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T20:10:02.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "ABC Retail\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "ABC Retail\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T20:09:43.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Program.cs",
+              "RelativeDocumentMoniker": "ABC Retail\\Program.cs",
+              "ToolTip": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Program.cs",
+              "RelativeToolTip": "ABC Retail\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T19:59:36.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Views\\Home\\AdminDashboard.cshtml",
+              "RelativeDocumentMoniker": "ABC Retail\\Views\\Home\\AdminDashboard.cshtml",
+              "ToolTip": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Views\\Home\\AdminDashboard.cshtml",
+              "RelativeToolTip": "ABC Retail\\Views\\Home\\AdminDashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T20:12:24.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TableClients.cs",
+              "DocumentMoniker": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Services\\TableClients.cs",
+              "RelativeDocumentMoniker": "ABC Retail\\Services\\TableClients.cs",
+              "ToolTip": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Services\\TableClients.cs",
+              "RelativeToolTip": "ABC Retail\\Services\\TableClients.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T20:07:09.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SqlUserService.cs",
+              "DocumentMoniker": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Services\\SqlUserService.cs",
+              "RelativeDocumentMoniker": "ABC Retail\\Services\\SqlUserService.cs",
+              "ToolTip": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Services\\SqlUserService.cs",
+              "RelativeToolTip": "ABC Retail\\Services\\SqlUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T20:06:38.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\appsettings.json",
+              "RelativeDocumentMoniker": "ABC Retail\\appsettings.json",
+              "ToolTip": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\appsettings.json",
+              "RelativeToolTip": "ABC Retail\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-14T17:45:23.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Views\\Queue\\Index.cshtml",
+              "RelativeDocumentMoniker": "ABC Retail\\Views\\Queue\\Index.cshtml",
+              "ToolTip": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Views\\Queue\\Index.cshtml",
+              "RelativeToolTip": "ABC Retail\\Views\\Queue\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-06T17:23:44.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "QueueController.cs",
+              "DocumentMoniker": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Controllers\\QueueController.cs",
+              "RelativeDocumentMoniker": "ABC Retail\\Controllers\\QueueController.cs",
+              "ToolTip": "C:\\Users\\marco\\OneDrive\\Desktop\\School\\Degree\\Year 2\\CLDV6212\\Website\\ABC Retail\\ABC Retail\\ABC Retail\\Controllers\\QueueController.cs",
+              "RelativeToolTip": "ABC Retail\\Controllers\\QueueController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T17:24:06.529Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

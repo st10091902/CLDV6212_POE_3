@@ -1,0 +1,13 @@
+﻿@model int
+
+@{
+    ViewData["Title"] = "Order Placed";
+}
+
+<h2>Order Placed</h2>
+
+<p>Your order has been placed successfully.</p>
+<p><strong>Order ID:</strong> @Model</p>
+
+<a asp-controller="Home" asp-action="Index" class="btn btn-primary">Back to Home</a>
+<a asp-controller="Cart" asp-action="Index" class="btn btn-secondary">View Cart</a>
